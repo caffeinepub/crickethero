@@ -1,0 +1,126 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+    /* White background */
+    --background: 0.99 0 0;
+    --foreground: 0.13 0.015 260;
+    /* Cards */
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.015 260;
+    /* Popover */
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.015 260;
+    /* Primary: Deep black */
+    --primary: 0.12 0.01 260;
+    --primary-foreground: 0.99 0 0;
+    /* Secondary: Off-white */
+    --secondary: 0.96 0.003 260;
+    --secondary-foreground: 0.13 0.015 260;
+    /* Muted */
+    --muted: 0.96 0.003 260;
+    --muted-foreground: 0.5 0.015 260;
+    /* Accent: Cricket Green */
+    --accent: 0.52 0.16 145;
+    --accent-foreground: 1 0 0;
+    /* Destructive: Red */
+    --destructive: 0.52 0.2 25;
+    --destructive-foreground: 0.985 0 0;
+    /* Border */
+    --border: 0.91 0.005 260;
+    --input: 0.91 0.005 260;
+    --ring: 0.52 0.16 145;
+    /* Chart */
+    --chart-1: 0.52 0.16 145;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    /* Sidebar */
+    --sidebar: 0.12 0.01 260;
+    --sidebar-foreground: 0.99 0 0;
+    --sidebar-primary: 0.52 0.16 145;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.2 0.01 260;
+    --sidebar-accent-foreground: 0.99 0 0;
+    --sidebar-border: 0.25 0.01 260;
+    --sidebar-ring: 0.52 0.16 145;
+    /* Custom tokens */
+    --cricket-green: 0.52 0.16 145;
+    --cricket-green-hover: 0.45 0.16 145;
+    --cricket-green-light: 0.92 0.06 145;
+    --cricket-black: 0.1 0.01 260;
+    --cricket-header: 0.08 0.005 260;
+    --cricket-red: 0.52 0.2 25;
+    --cricket-star: 0.82 0.17 90;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Satoshi", system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Satoshi", "Plus Jakarta Sans", system-ui, sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .text-cricket-green {
+    color: oklch(var(--cricket-green));
+  }
+  .bg-cricket-green {
+    background-color: oklch(var(--cricket-green));
+  }
+  .hover\:bg-cricket-green-hover:hover {
+    background-color: oklch(var(--cricket-green-hover));
+  }
+  .bg-cricket-green-light {
+    background-color: oklch(var(--cricket-green-light));
+  }
+  .bg-cricket-black {
+    background-color: oklch(var(--cricket-black));
+  }
+  .bg-cricket-header {
+    background-color: oklch(var(--cricket-header));
+  }
+  .text-cricket-red {
+    color: oklch(var(--cricket-red));
+  }
+  .bg-cricket-red {
+    background-color: oklch(var(--cricket-red));
+  }
+  .text-cricket-star {
+    color: oklch(var(--cricket-star));
+  }
+  .border-cricket-green {
+    border-color: oklch(var(--cricket-green));
+  }
+}
